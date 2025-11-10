@@ -1,4 +1,4 @@
 
-public class gite {
-
+public static void main(String[]args) {
+	
 }
